@@ -10,4 +10,6 @@ As with Chiaki
 - Make sure you have a good wifi network
 - Make sure that your ps4/5 is connected by LAN cable.
 
+Please read the wiki to the right.
+
 Good luck!
