@@ -25,9 +25,10 @@ Run the companion app and generate a device id, then press n
 
 You should see this screen which offers you a URL or a QR code.
 
-**LINUX BROWSERS WILL NOT WORK. For me, I use the QR code to log in and it works every single time.**
+# **LINUX BROWSERS WILL NOT WORK. 
+# For me, I use the QR code to log in and it works every single time.**
 
-<img width="600" height="700" alt="step_2" src="https://github.com/user-attachments/assets/73053289-7a7b-4c7f-93db-885fbe9f8b6a" />
+<img width="600" height="700" alt="step_2_censored" src="https://github.com/user-attachments/assets/3655a7c7-5880-429a-b734-f32852f26664" />
 
 When you scan it, you should be brought through the redirect flow to the login page.
 After you login, you should see this screen:
