@@ -45,13 +45,13 @@ You should be brought to the "server" screen. Press s to start. This will start 
 <img width="900" height="1000" alt="step_5_censored" src="https://github.com/user-attachments/assets/25261e55-1384-4496-9232-852a9fa37654" />
 
 Now, go over to akira.
-
-<img width="1280" height="720" alt="step_5_censored" src="https://github.com/user-attachments/assets/f397d56e-7052-4b8f-940e-0b07c2b2f139" />
+![settings](https://github.com/user-attachments/assets/f397d56e-7052-4b8f-940e-0b07c2b2f139)
 
 Enter the IP address for your pc which is running the companion app. As I have a few network interfaces on my examples, I know the one that I need is 192.168.1.6. yours may vary depending on your local network.
 
 Press the Fetch button. This will connect to the companion app and fetch from the http server we are running
-<img width="1280" height="720" alt="step_5_censored" src="https://github.com/user-attachments/assets/0c2f4def-3fa8-4703-be27-2861df01c1eb" />
+
+![settings](https://github.com/user-attachments/assets/0c2f4def-3fa8-4703-be27-2861df01c1eb)
 
 You should now see this:
 
