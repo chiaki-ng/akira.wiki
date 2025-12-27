@@ -11,7 +11,7 @@ Then run
 
 And nxlink should send it straight to your switch.
 
-To pull any core dumps off the switch, you can use the script at ns_debug.sh written by xfangfang (to be merged soon)
+To pull any crash logs off the switch, you can use the script at scripts/ns_debug.sh written by xfangfang to pull out exactly where it crashed
 
 ```
 
