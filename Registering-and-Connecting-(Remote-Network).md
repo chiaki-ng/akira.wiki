@@ -16,6 +16,8 @@ For this bit, you will need the **companion app** that comes with the release of
 
 _I have not tested this on Windows and MacOS, only on Void Linux as that is my daily driver, however this is go (with CGO disabled) and so it should be fine_
 
+To run the companion app in macOS/linux, download it, then `chmod +x` it, and then `./akira-companion-linux-amd64` (or whatever the companion app's name is).
+
 Run the companion app and generate a device id, then press n
 
 <img width="600" height="320" alt="step_1" src="https://github.com/user-attachments/assets/5c629d22-067b-43fb-83f5-a4b44d66ad5c" />
