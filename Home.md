@@ -2,7 +2,7 @@ Akira is a wrapper around [chiaki-ng](https://github.com/streetpea/chiaki-ng) to
 
 It uses a fork with some switch specific changes which I hope to upstream eventually, mainly around the cryptography section for PSN handshakes/connections. This fork is located [here](https://github.com/xlanor/chiaki-ng).
 
-I previously did this in tree, however due to the amount of changes that I was making to this it was much better to take it out of tree than to break the .nro build for everyone.
+I previously did this in tree, however due to the amount of changes that I was making to this it was much better to take it out of tree than to break the .nro build for everyone. I should also point out that I don't own a ps4, so I don't know if it will work for it. Let me know!
 
 Other custom libraries include a [forked cURL](https://github.com/xlanor/curl) with websockets enabled and the libNX VTLS work done by [yellows8](https://github.com/devkitPro/curl/commits/libnx-backend/) to utilise libNX for cryptography purposes where possible.
 
