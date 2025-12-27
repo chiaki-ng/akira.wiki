@@ -1,3 +1,5 @@
+All features that were avaliable in chiaki-ng switch should be avaliable, plus...
+
 - Deprecate the original borealis version that was used and use xfangfang's fork of [borealis](https://github.com/xfangfang/borealis) with the [yoga](https://github.com/facebook/yoga) rendering engine
 - Used [deko3d](https://github.com/devkitPro/deko3d) for rendering rather than openGL.
 - Added gyro reset event (and handled it).
