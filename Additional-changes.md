@@ -8,3 +8,4 @@
 - Rather than going to the HID directly, use the built in rumble methods exposed in borealis. 
 - Stream debug menu to show some stats (hold down - for 3 seconds). Dont recommend you show stats all the time because I hacked it in.
 - **Basic support for remote play**
+- Ability to swap A and B buttons because Sony has to be special.
