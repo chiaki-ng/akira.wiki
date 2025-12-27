@@ -1,5 +1,6 @@
-All features that were avaliable in chiaki-ng switch should be avaliable, plus...
+**All features that were avaliable in chiaki-ng switch should be avaliable, like haptics, hwdecoding, login pin, bla bla** plus...
 
+- **Basic support for remote play**. I didnt test this that much because I dont use it that much
 - Deprecate the original borealis version that was used and use xfangfang's fork of [borealis](https://github.com/xfangfang/borealis) with the [yoga](https://github.com/facebook/yoga) rendering engine
 - Used [deko3d](https://github.com/devkitPro/deko3d) for rendering rather than openGL.
 - Added gyro reset event (and handled it).
@@ -11,5 +12,4 @@ All features that were avaliable in chiaki-ng switch should be avaliable, plus..
 - Stream debug menu to show some stats (hold down - for 3 seconds). Dont recommend you show stats all the time because I hacked it in.
 - Stream menu also allows you to do a clean disconnect without having to exit the entire app, and also disconnect by putting it to sleep and returning to the akira menu to play another console. Im not sure why you would want to do this, but you have a choice now
 - The default behaviour when you exit the homebrew app now **will put your console immediately to sleep**
-- **Basic support for remote play**
 - Ability to swap A and B buttons because Sony has to be special.
