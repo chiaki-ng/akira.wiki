@@ -2,7 +2,7 @@
 
 - **Basic support for remote play**. I didnt test this that much because I dont use it that much
 - Deprecate the original borealis version that was used and use xfangfang's fork of [borealis](https://github.com/xfangfang/borealis) with the [yoga](https://github.com/facebook/yoga) rendering engine
-- Used [deko3d](https://github.com/devkitPro/deko3d) for rendering rather than openGL.
+- Used [deko3d](https://github.com/devkitPro/deko3d) for rendering rather than openGL. This should now be zero-copy
 - Added gyro reset event (and handled it).
 - No longer need to compile switch-dav1d and switch-ffmpeg with hwaccel support as these have been brought into devkitpro
 - Just used the devkitpro builder docker image 
