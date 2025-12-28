@@ -10,6 +10,8 @@ Now, put your PS into pairing mode and have the 8 digit code ready.
 
 Akira's discovery should run periodically and pick it up.
 
+**Note: this discovery only works if you are on the same subnet**
+
 ![2025122709321200-7CBCCE282CD36658AB28471FB4791102](https://github.com/user-attachments/assets/8f834708-ad7b-468e-8f3b-bae78769ccb1)
 
 Hit register and enter the 8 digit code. You should now be able to wake/connect
