@@ -11,6 +11,7 @@ The same [prereqs](https://streetpea.github.io/chiaki-ng/setup/remoteconnection/
 * **Console must be registered locally prior to using remote connection via PSN**. This is required for the registration key
 * Remote Connection via PSN for PS4 only works with the main registered console for your PSN account (Note: this is a limitation imposed by Sony not a limitation specific to chiaki-ng)
 
+
 I never tested this on a PS4, so good luck!
 
 For this bit, you will need the **companion app** that comes with the release of akira. This app will run on a computer **on the same network as your switch**
