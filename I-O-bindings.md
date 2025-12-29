@@ -30,7 +30,6 @@
   |---------------|----------------------------------------------|
   | Gyroscope     | Passed through (with axis remapping)         |
   | Accelerometer | Passed through (with zeroing calibration)    |
-  | Orientation   | Converted from rotation matrix to quaternion |
 
 ## Custom
 
