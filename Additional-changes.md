@@ -1,6 +1,7 @@
 **All features that were avaliable in chiaki-ng switch should be avaliable, like haptics, hwdecoding, login pin, bla bla** plus...
 
 - **Basic support for remote play**. I didnt test this that much because I dont use it that much
+- Select bitrate.
 - Deprecate the original borealis version that was used and use xfangfang's fork of [borealis](https://github.com/xfangfang/borealis) with the [yoga](https://github.com/facebook/yoga) rendering engine
 - Used [deko3d](https://github.com/devkitPro/deko3d) for rendering rather than openGL. This should now be zero-copy
 - Added gyro reset event (and handled it).
