@@ -7,7 +7,7 @@
 - Added gyro reset event (and handled it).
 - No longer need to compile switch-dav1d and switch-ffmpeg with hwaccel support as these have been brought into devkitpro
 - Just used the devkitpro builder docker image 
-- Removed mbedTLS entirely and replace with libnx/software crypto built on hardware-accelerated crypto/micro-ecc depending on what algorithm is needed. [forked chiaki-ng:](https://github.com/xlanor/chiaki-ng/blob/5907140e730ff975a01aa8a6eca51ac5c6ca9f41/lib/src/crypto/libnx/README.md). This should provide significant benefits as GMAC is used for authenticating every packet in takion, and now it uses the switch's hardware-accelerated AES supplied by libnx rather than pure software AES.
+- Removed mbedTLS entirely and replace with libnx/software crypto built on hardware-accelerated crypto/micro-ecc depending on what algorithm is needed. [forked chiaki-ng:](https://github.com/xlanor/chiaki-ng/blob/5907140e730ff975a01aa8a6eca51ac5c6ca9f41/lib/src/crypto/libnx/README.md). 
 - Use libNX starting from 4.1.0 and used a [custom](https://github.com/xlanor/curl) version of cURL 8.18.0 with the libNX vTLS backend. 
 - Rather than going to the HID directly, use the built in rumble methods exposed in borealis. 
 - Stream debug menu to show some stats (hold down - for 3 seconds). Dont recommend you show stats all the time because I hacked it in.
