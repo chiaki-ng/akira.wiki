@@ -9,8 +9,8 @@
   | D-pad             | D-pad                                     |
   | L                 | L1                                        |
   | R                 | R1                                        |
-  | ZL                | L2 (full press, 0xFF)                     |
-  | ZR                | R2 (full press, 0xFF)                     |
+  | ZL                | L2                                        |
+  | ZR                | R2                                        |
   | Left Stick Click  | L3                                        |
   | Right Stick Click | R3                                        |
   | Plus (+)          | Options                                   |
