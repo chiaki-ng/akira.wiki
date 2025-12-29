@@ -67,3 +67,8 @@ And now, go back to the main menu, and hit the Find Remote button. you should se
 ![2025122709332800-7CBCCE282CD36658AB28471FB4791102](https://github.com/user-attachments/assets/057ca7b8-1300-4d3d-8cc3-6a80314adcc8)
 
 For obvious reasons, unless you really enjoy round-trip latency, do not use the remote option when you are on a local network.
+
+**My personal experience:**
+
+- dont refresh token too many times in one minute, PSN may ban you
+- the first time you connect while waking it up from sleep, it may fail, try a couple of times
