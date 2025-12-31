@@ -70,5 +70,5 @@ For obvious reasons, unless you really enjoy round-trip latency, do not use the 
 
 **My personal experience:**
 
-- dont refresh token too many times in one minute, PSN may ban you
+- dont refresh token too many times in one minute, PSN may time you out
 - the first time you connect while waking it up from sleep, it may fail, try a couple of times
