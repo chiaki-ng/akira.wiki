@@ -5,6 +5,7 @@
 - Deprecate the original borealis version that was used and use xfangfang's fork of [borealis](https://github.com/xfangfang/borealis) with the [yoga](https://github.com/facebook/yoga) rendering engine
 - Used [deko3d](https://github.com/devkitPro/deko3d) for rendering rather than openGL. 
 - Added gyro reset event (and handled it).
+- allow users to select which (left/right) would be used for gyro, default left
 - No longer need to compile switch-dav1d and switch-ffmpeg with hwaccel support as these have been brought into devkitpro
 - Just used the devkitpro builder docker image 
 - Removed mbedTLS entirely and replace with libnx/software crypto built on hardware-accelerated crypto/micro-ecc depending on what algorithm is needed. [forked chiaki-ng:](https://github.com/xlanor/chiaki-ng/blob/5907140e730ff975a01aa8a6eca51ac5c6ca9f41/lib/src/crypto/libnx/README.md). 
