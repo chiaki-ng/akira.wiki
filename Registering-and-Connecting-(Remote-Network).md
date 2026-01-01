@@ -72,3 +72,6 @@ For obvious reasons, unless you really enjoy round-trip latency, do not use the 
 
 - dont refresh token too many times in one minute, PSN may time you out
 - the first time you connect while waking it up from sleep, it may fail, try a couple of times
+- companion app stores your tokens in AppData, and switch side stores your tokens in config. You can delete them from AppData after they have gone over to the switch which will handle refreshing for you (Find Remote will refresh for you).
+- Same details as everywhere else applied (No amount of code can authenticate to PSN by sheer willpower)
+- I do not collect or track any information at all for this application. 
