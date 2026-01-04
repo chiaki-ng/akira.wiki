@@ -11,7 +11,11 @@ As with Chiaki
 - The access point preferably be wired backhaul.
 - Your router shouldnt be dropping packets due to load.
 - Make sure that your ps4/5 is connected by ethernet. It is possible to stream via wifi, I have done it, but you need all of the above too.
-- Make sure you dont have any rouge sysmodules that is consuming 100% of your core 3
+- Make sure you dont have any rouge sysmodules that is consuming 100% of your core 3. This is very important.
+
+In my tests using a clean emummc, I found that if you have some residual garbage from whichever hats pack of the day you want to use and your core 3 spikes to 100%, you will definitely encounter frame drops and stuttering.
+
+Please only use a clean emunand from https://switch.hacks.guide/
 
 Please read the wiki to the right.
 
