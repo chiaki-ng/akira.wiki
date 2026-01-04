@@ -12,19 +12,6 @@ As with Chiaki
 - Your router shouldnt be dropping packets due to load.
 - Make sure that your ps4/5 is connected by ethernet. It is possible to stream via wifi, I have done it, but you need all of the above too.
 
-Personal ancedotes:
-
-When using mikrotik, please ensure that fasttrack is off for UDP. This was causing issues for me.
-
-```
-[admin@MikroTik] > /ip firewall filter print where action=fasttrack-connection or comment~"Bypass"
-Flags: X - disabled, I - invalid; D - dynamic
- 1 X  ;;; defconf: fasttrack
-      chain=forward action=fasttrack-connection hw-offload=yes connection-state=established,related
-
- 2    ;;; FastTrack TCP only (UDP excluded for streaming)
-      chain=forward action=fasttrack-connection hw-offload=no connection-state=established,related protocol=tcp
-```
 
 
 Please read the wiki to the right.
