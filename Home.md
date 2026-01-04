@@ -10,6 +10,10 @@ As with Chiaki
 - Make sure you have a good wifi network
 - Make sure that your ps4/5 is connected by LAN cable.
 
+Personal ancedotes:
+
+if you use mikrotik, please make sure you exclude udp from fasttrack.
+
 Please read the wiki to the right.
 
 Good luck!
