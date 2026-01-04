@@ -7,12 +7,25 @@ I previously did this in tree, however due to the amount of changes that I was m
 Other custom libraries include a [forked cURL](https://github.com/xlanor/curl) with websockets enabled and the libNX VTLS work done by [yellows8](https://github.com/devkitPro/curl/commits/libnx-backend/) to utilise libNX for cryptography purposes where possible.
 
 As with Chiaki
-- Make sure you have a good wifi network
+- Make sure you have a good wifi network. having a 5G network is insufficient, you need to have a good signal to it.
+- The access point preferably be wired backhaul.
+- Your router shouldnt be dropping packets due to load.
 - Make sure that your ps4/5 is connected by LAN cable.
 
 Personal ancedotes:
 
-if you use mikrotik, please make sure you exclude udp from fasttrack.
+When using mikrotik, please ensure that fasttrack is off for UDP. This was causing issues for me.
+
+```
+[admin@MikroTik] > /ip firewall filter print where action=fasttrack-connection or comment~"Bypass"
+Flags: X - disabled, I - invalid; D - dynamic
+ 1 X  ;;; defconf: fasttrack
+      chain=forward action=fasttrack-connection hw-offload=yes connection-state=established,related
+
+ 2    ;;; FastTrack TCP only (UDP excluded for streaming)
+      chain=forward action=fasttrack-connection hw-offload=no connection-state=established,related protocol=tcp
+```
+
 
 Please read the wiki to the right.
 
