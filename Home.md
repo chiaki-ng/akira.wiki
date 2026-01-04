@@ -12,8 +12,6 @@ As with Chiaki
 - Your router shouldnt be dropping packets due to load.
 - Make sure that your ps4/5 is connected by ethernet. It is possible to stream via wifi, I have done it, but you need all of the above too.
 
-
-
 Please read the wiki to the right.
 
 Good luck!
