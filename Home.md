@@ -7,10 +7,10 @@ I previously did this in tree, however due to the amount of changes that I was m
 Other custom libraries include a [forked cURL](https://github.com/xlanor/curl) with websockets enabled and the libNX VTLS work done by [yellows8](https://github.com/devkitPro/curl/commits/libnx-backend/) to utilise libNX for cryptography purposes where possible.
 
 As with Chiaki
-- Make sure you have a good wifi network. having a 5G network is insufficient, you need to have a good signal to it.
+- Make sure you have a good wifi network. having a 5G wireless network is insufficient, you need to have a good signal to it.
 - The access point preferably be wired backhaul.
 - Your router shouldnt be dropping packets due to load.
-- Make sure that your ps4/5 is connected by LAN cable.
+- Make sure that your ps4/5 is connected by ethernet.
 
 Personal ancedotes:
 
