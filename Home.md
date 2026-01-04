@@ -11,6 +11,7 @@ As with Chiaki
 - The access point preferably be wired backhaul.
 - Your router shouldnt be dropping packets due to load.
 - Make sure that your ps4/5 is connected by ethernet. It is possible to stream via wifi, I have done it, but you need all of the above too.
+- Make sure you dont have any rouge sysmodules that is consuming 100% of your core 3
 
 Please read the wiki to the right.
 
