@@ -10,7 +10,7 @@ As with Chiaki
 - Make sure you have a good wifi network. having a 5G wireless network is insufficient, you need to have a good signal to it.
 - The access point preferably be wired backhaul.
 - Your router shouldnt be dropping packets due to load.
-- Make sure that your ps4/5 is connected by ethernet.
+- Make sure that your ps4/5 is connected by ethernet. It is possible to stream via wifi, I have done it, but you need all of the above too.
 
 Personal ancedotes:
 
