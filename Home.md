@@ -8,12 +8,12 @@ Other custom libraries include a [forked cURL](https://github.com/xlanor/curl) w
 
 As with Chiaki
 - **Make sure you have a good wifi network. having a 5G wireless network is insufficient, you need to have a good signal to it.**
-**- The access point preferably be wired backhaul.**
-**- Your router shouldnt be dropping packets due to load.**
-**- Make sure that your ps4/5 is connected by ethernet. It is possible to stream via wifi, I have done it, but you need all of the above too.**
-**- Make sure you dont have any rouge sysmodules that is consuming 100% of your core 3. This is very important.**
+- **The access point preferably be wired backhaul.**
+- **Your router shouldnt be dropping packets due to load.**
+- **Make sure that your ps4/5 is connected by ethernet. It is possible to stream via wifi, I have done it, but you need all of the above too.**
+- **Make sure you dont have any rouge sysmodules that is consuming 100% of your core 3. This is very important.**
 
-In my tests using a clean emummc, I found that if you have some residual garbage from whichever hats pack of the day you want to use and your core 3 spikes to 100%, you will definitely encounter frame drops and stuttering.
+In my tests using a clean emummc, I found out that rouge sysmodules may cause core 3 to go to 100%, you can see this by using the tesla system status overlay homebrew
 
 Please only use a clean emunand from https://switch.hacks.guide/
 
