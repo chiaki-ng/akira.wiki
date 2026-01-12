@@ -12,13 +12,13 @@ As with Chiaki
 - **Your router shouldnt be dropping packets due to load.**
 - **Make sure that your ps4/5 is connected by ethernet. It is possible to stream via wifi, I have done it, but you need all of the above too.**
 - **Make sure you dont have any rouge sysmodules that is consuming 100% of your core 3. This is very important.**
-- **PLEASE MAKE SURE YOUR NETWORK IS STABLE**
+- **PLEASE MAKE SURE YOUR NETWORK IS STABLE AND NOT DROPPING ANY PACKETS/UNDER HEAVY LOAD**
 
-Here's an example of a bad network config that did not have VLAN filtering enabled, and was killing the access points by spiking them to 100% CPU usage by flooding them with bad packets
+Here's an example of a bad network config that did not have VLAN filtering enabled, and was killing the access points by spiking them to 100% CPU usage by flooding them with bad packets. As you can imagine, the game was almost unplayable.
 
 <img width="814" height="676" alt="image" src="https://github.com/user-attachments/assets/d16aecfd-bf3c-4810-993b-b34317e7c2a8" />
 
-As you can imagine, the game was almost unplayable.
+
 
 In my tests using a clean emummc, I found out that rouge sysmodules may cause core 3 to go to 100%, you can see this by using the tesla system status overlay homebrew
 
