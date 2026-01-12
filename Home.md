@@ -12,7 +12,7 @@ As with Chiaki
 - **Your router shouldnt be dropping packets due to load.**
 - **Make sure that your ps4/5 is connected by ethernet. It is possible to stream via wifi, I have done it, but you need all of the above too.**
 - **Make sure you dont have any rouge sysmodules that is consuming 100% of your core 3. This is very important.**
-
+- **PLEASE MAKE SURE YOUR NETWORK IS STABLE**
 
 Here's an example of a bad network config that did not have VLAN filtering enabled, and was killing the access points by spiking them to 100% CPU usage by flooding them with bad packets
 
