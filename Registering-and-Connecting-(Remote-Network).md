@@ -16,7 +16,7 @@ I never tested this on a PS4, so good luck!
 
 For this bit, you will need the **companion app** that comes with the release of akira. This app will run on a computer **on the same network as your switch**
 
-_I have not tested this on Windows and MacOS, only on Void Linux as that is my daily driver, however this is go (with CGO disabled) and so it should be fine_
+_I have not tested this on Windows and MacOS, only on Void Linux as that is my daily driver, however this is go (with CGO disabled) and so it should be fine. I do not intend to develop for any OS other than Linux, if it is not working for you, please fix it and send me a PR, dont ask me to install Windows._
 
 To run the companion app in macOS/linux, download it, then `chmod +x` it, and then `./akira-companion-linux-amd64` (or whatever the companion app's name is).
 
