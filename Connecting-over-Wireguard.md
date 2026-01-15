@@ -1,4 +1,4 @@
-This feature is experimental and still being tweaked before release, but I've started writing the docs for this first.
+# This feature is experimental and still being tweaked before release, but I've started writing the docs for this first. I may not release this if I am unable to make it stable enough
 
 Wireguard is a VPN solution. You can read about it [here](https://www.wireguard.com/).
 
