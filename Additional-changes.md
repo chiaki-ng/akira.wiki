@@ -15,6 +15,10 @@
 - Stream menu also allows you to do a clean disconnect without having to exit the entire app, and also disconnect by putting it to sleep and returning to the akira menu to play another console. Im not sure why you would want to do this, but you have a choice now
 - The default behaviour when you exit the homebrew app now **will put your console immediately to sleep**
 - Ability to swap A and B buttons because Sony has to be special.
+- userland wireguard support
+- default request for new I-frame on frame corruption
+
+
 
 
 **DO NOT LEAVE THE STATS MENU OPEN AS IT WILL DEGRADE PERFORMANCE AND ITS ONLY MEANT TO BE USED IN DEVELOPMENT/DEBUG**
