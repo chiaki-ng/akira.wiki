@@ -15,8 +15,8 @@
 - Stream menu also allows you to do a clean disconnect without having to exit the entire app, and also disconnect by putting it to sleep and returning to the akira menu to play another console. Im not sure why you would want to do this, but you have a choice now
 - userland wireguard support
 - default request for new I-frame on frame corruption
-- Remappable basic options
-- Sleep control on exit.
+- Remappable input bindings for all except for arrow buttons
+- Sleep console on exit.
 
 
 **DO NOT LEAVE THE STATS MENU OPEN AS IT WILL DEGRADE PERFORMANCE AND ITS ONLY MEANT TO BE USED IN DEVELOPMENT/DEBUG**
