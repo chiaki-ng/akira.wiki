@@ -1,3 +1,9 @@
+As of v0.4.0, akira displays these mappings in the button configuration menu.
+
+These mappings can also be remapped. 
+
+This page is left here for legacy reasons
+
 ##   Button Mappings (Switch → PS4/PS5)
 
   | Nintendo Switch   | PlayStation                               |
@@ -29,7 +35,6 @@
   | Data          | Mapping                                      |
   |---------------|----------------------------------------------|
   | Gyroscope     | Passed through (with axis remapping)         |
-  | Accelerometer | Passed through (with zeroing calibration)    |
 
 ## Custom
 
