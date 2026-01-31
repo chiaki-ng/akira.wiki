@@ -2,7 +2,7 @@
 
 - **Basic support for remote play**. The SAME CAVEATS WITH CHIAKI-NG, PSPLAY, PSPORTAL, etc STILL APPLIES. YOU NEED TO PUNCH THROUGH TO PSN FOR INITIATION. I didnt test this that much because I dont use it that much
 - Select bitrate.
-- Hidden menu (think about android and how you unlock developer settings) to raise bitrate caps up to 30k
+- Hidden menu (think about android and how you unlock developer settings) to raise bitrate caps up to 30k. Ultimately, you request for the bitrate, and the ps5 may or may not give it to you. It's not a constant bitrate encoding by any means.
 - Deprecate the original borealis version that was used and use xfangfang's fork of [borealis](https://github.com/xfangfang/borealis) with the [yoga](https://github.com/facebook/yoga) rendering engine
 - Used [deko3d](https://github.com/devkitPro/deko3d) for rendering rather than openGL. 
 - Added gyro reset event (and handled it).
