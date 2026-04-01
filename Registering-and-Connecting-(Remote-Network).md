@@ -3,8 +3,7 @@ A horribly re-encoded video to get under github's 10mb limit:
 https://github.com/user-attachments/assets/1ae8a3e3-9123-43cf-ae2e-f038383ef87d
 
 
-# I wrote this for fun but I dont really use this feature. If you turn up demanding for help with no information to help me debug, I will ignore you.
-
+# I wrote this for fun but I dont really use this feature. UDP holepunching is tricky and may or may not work. 
 
 The same [prereqs](https://streetpea.github.io/chiaki-ng/setup/remoteconnection/) apply.
 
