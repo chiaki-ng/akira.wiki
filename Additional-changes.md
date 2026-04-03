@@ -4,7 +4,7 @@
 - Select bitrate.
 - Hidden menu (think about android and how you unlock developer settings) to raise bitrate caps up to 30k. Ultimately, you request for the bitrate, and the ps5 may or may not give it to you. It's not a constant bitrate encoding by any means.
 - Deprecate the original borealis version that was used and use xfangfang's fork of [borealis](https://github.com/xfangfang/borealis) with the [yoga](https://github.com/facebook/yoga) rendering engine
-- Used [deko3d](https://github.com/devkitPro/deko3d) for rendering rather than openGL. 
+- Used [deko3d](https://github.com/devkitPro/deko3d) for rendering rather than openGL. Rather than having a 3 frame copy buffer, this is now fully zero-copy.
 - Added gyro reset event (and handled it).
 - allow users to select which (left/right) would be used for gyro, default left
 - No longer need to compile switch-dav1d and switch-ffmpeg with hwaccel support as these have been brought into devkitpro
