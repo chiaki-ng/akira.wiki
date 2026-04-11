@@ -18,6 +18,7 @@
 - default request for new I-frame on frame corruption
 - Remappable input bindings for all except for arrow buttons
 - Sleep console on exit.
+- apply a slight noise texture for color debanding, with configurable strengths
 
 
 **DO NOT LEAVE THE STATS MENU OPEN AS IT WILL DEGRADE PERFORMANCE AND ITS ONLY MEANT TO BE USED IN DEVELOPMENT/DEBUG**
