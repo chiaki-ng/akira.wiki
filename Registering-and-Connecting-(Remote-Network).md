@@ -8,7 +8,7 @@ https://github.com/user-attachments/assets/1ae8a3e3-9123-43cf-ae2e-f038383ef87d
 The same [prereqs](https://streetpea.github.io/chiaki-ng/setup/remoteconnection/) apply.
 
 * Console must be updated to the latest firmware
-* **Console must be registered locally prior to using remote connection via PSN**. This is required for the registration key
+* ###  **Console must be registered locally prior to using remote connection via PSN**. This is required for the registration key
 * Remote Connection via PSN for PS4 only works with the main registered console for your PSN account (Note: this is a limitation imposed by Sony not a limitation specific to chiaki-ng)
 
 
