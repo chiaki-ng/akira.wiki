@@ -139,6 +139,8 @@ The following is a list of projects that I personally would donate to
 
 - [Streetpea](https://github.com/streetpea/chiaki-ng) for his work on chiaki-ng (Buy him a coffee)
 - [devkitPro](https://www.patreon.com/devkitPro) for their work on maintaining toolchains for homebrew platforms.
+- [KDE](https://kde.org/donate/) for their work on a free, fully fledged DE that I use on a regular basis
+- Any Linux distribution in need of donation.
 - [Make-A-Wish](https://www.make-a-wish.org.uk/) to try and help put a smile on somebody else's face.
 - [Soup Kitchen London](https://soupkitchenlondon.org/) to help to feed the homeless.
 
