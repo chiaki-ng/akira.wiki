@@ -74,12 +74,21 @@ Caveat: I wrote this for fun but I dont really use this feature. **UDP holepunch
 
 Since most people cant be bothered to read, I'm going to put this in red: 
 
-<span style="color: red;">Please read the below very, very carefully</span>
+<code style="color : name_color">Please read the below very carefully</code>
 The same [prereqs](https://streetpea.github.io/chiaki-ng/setup/remoteconnection/) apply.
 
 * Console must be updated to the latest firmware
-* ###  **Console must be registered locally prior to using remote connection via PSN**. This is required for the registration key
+* **Console must be registered locally prior to using remote connection via PSN**. This is required for the registration key
 * Remote Connection via PSN for PS4 only works with the main registered console for your PSN account (Note: this is a limitation imposed by Sony not a limitation specific to chiaki-ng)
+
+After that, its very simple:
+
+Hit the Find Remote button
+<img width="1280" height="720" alt="2026072511330100-A0A2B0817EBF0D89637D53488325D969" src="https://github.com/user-attachments/assets/366ab74c-a646-439e-a308-4479dee0a76e" />
+
+Link it to a local console.
+<img width="1280" height="720" alt="2026072511330400-A0A2B0817EBF0D89637D53488325D969" src="https://github.com/user-attachments/assets/52c88649-b54e-4c88-9d46-e13daeeb7888" />
+
 
 # FAQ
 
