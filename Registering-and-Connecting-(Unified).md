@@ -42,6 +42,7 @@ You should be brought to the "server" screen. Press s to start. This will start 
 
 <img width="704" height="392" alt="Screenshot 2026-07-25 at 11 14 59" src="https://github.com/user-attachments/assets/b2143d69-0c2c-46ce-86e8-46d883c7d8f8" />
 
+# Fetch the token from akira
 Now, go over to akira.
 ![settings](https://github.com/user-attachments/assets/f397d56e-7052-4b8f-940e-0b07c2b2f139)
 
@@ -54,6 +55,9 @@ Press the Fetch button. This will connect to the companion app and fetch from th
 You should now see this:
 
 ![tok](https://github.com/user-attachments/assets/b8f6d9d0-d519-4730-b15a-d5b9e07bc399)
+
+# Adding your first host (local)
+
 
 
 
