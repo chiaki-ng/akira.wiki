@@ -1,16 +1,16 @@
 **Since psn.flipscreen.games api is no longer working, and users kept asking and complaining that entering your account ID doesn't work, I have unified everything around the companion app instead.**
 
-# Set up your PS5/4 accordingly
+# 1. Set up your PS5/4 accordingly
 
 https://streetpea.github.io/chiaki-ng/setup/configuration/#registering-your-playstation
 
 Please read this carefully and set ensure that the base settings on the PS5/4 are set
 
-# Ensure that you're logged in to PSN
+# 2. Ensure that you're logged in to PSN
 
 Please ensure that you're already logged in to PSN before doing anything on your web browser.
 
-# Setup the companion app.
+# 3. Setup the companion app.
 
 For this bit, you will need the **companion app** that comes with the release of akira. This app will run on a computer **on the same network as your switch**. **If you encounter an issue with connecting to the companion app, it is likely an issue with network connectivity between the switch and the computer. Please make sure your companion server is reachable via curl**
 
@@ -20,7 +20,7 @@ To run the companion app in macOS/linux, download it, then `chmod +x` it, and th
 
 Run the companion app and generate a device id, then press n
 
-# Fetching the npsso tokens
+# 4. Fetching the npsso tokens
 
 <img width="845" height="359" alt="Screenshot 2026-07-25 at 11 17 36" src="https://github.com/user-attachments/assets/808e5e2e-2af9-4815-b95b-0cc08833aac3" />
 
@@ -38,7 +38,7 @@ Paste it in and press enter. it should authenticate
 
 Press n to go to the next step.
 
-# Start the HTTP Server.
+# 5. Start the HTTP Server.
 
 <img width="778" height="475" alt="Screenshot 2026-07-25 at 11 20 42" src="https://github.com/user-attachments/assets/c6d9b85d-cb52-405e-bfb8-a4a8a1d13dfc" />
 
@@ -46,7 +46,7 @@ You should be brought to the "server" screen. Press s to start. This will start 
 
 <img width="704" height="392" alt="Screenshot 2026-07-25 at 11 14 59" src="https://github.com/user-attachments/assets/b2143d69-0c2c-46ce-86e8-46d883c7d8f8" />
 
-# Fetch the token from akira
+# 6. Fetch the token from akira
 Now, go over to akira.
 ![settings](https://github.com/user-attachments/assets/f397d56e-7052-4b8f-940e-0b07c2b2f139)
 
@@ -60,7 +60,7 @@ You should now see this:
 
 ![tok](https://github.com/user-attachments/assets/b8f6d9d0-d519-4730-b15a-d5b9e07bc399)
 
-# Adding your first host (local)
+# 7. Adding your first host (local)
 
 Autodiscovery **only works on the same subnet**. As my PS5 is in a different subnet entirely, I just use manual here:
 
@@ -72,7 +72,7 @@ Hit register, and then enter the 8 digit pin from Pair with remote play
 
 ![register](https://github.com/user-attachments/assets/a9fa0f8d-1c14-46d8-ad42-1a2d0370e6c8)
 
-# Adding a host (remote)
+# 8. Adding a host (remote)
 
 Caveat: I wrote this for fun but I dont really use this feature. **UDP holepunching is tricky and it may or may not work**. 
 
