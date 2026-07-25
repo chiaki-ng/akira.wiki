@@ -64,6 +64,10 @@ Autodiscovery **only works on the same subnet**. As my PS5 is in a different sub
 
 ![register](https://github.com/user-attachments/assets/ff03c0e3-5c72-400b-97ae-1ecd961c373f)
 
+Hit register, and then enter the 8 digit pin from Pair with remote play
+
+![register](https://github.com/user-attachments/assets/a9fa0f8d-1c14-46d8-ad42-1a2d0370e6c8)
+
 
 # FAQ
 
