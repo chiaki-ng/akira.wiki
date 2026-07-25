@@ -49,11 +49,11 @@ Enter the IP address for your pc which is running the companion app. As I have a
 
 Press the Fetch button. This will connect to the companion app and fetch from the http server we are running
 
-<img width="1280" height="720" alt="2026072511311200-A0A2B0817EBF0D89637D53488325D969" src="https://github.com/user-attachments/assets/9d558983-edfa-4882-ac38-6514fc552540" />
+![fetch](https://github.com/user-attachments/assets/9d558983-edfa-4882-ac38-6514fc552540)
 
 You should now see this:
 
-<img width="1280" height="720" alt="2026072511284600-A0A2B0817EBF0D89637D53488325D969" src="https://github.com/user-attachments/assets/b8f6d9d0-d519-4730-b15a-d5b9e07bc399" />
+![tok](https://github.com/user-attachments/assets/b8f6d9d0-d519-4730-b15a-d5b9e07bc399)
 
 
 
