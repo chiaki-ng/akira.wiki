@@ -24,6 +24,30 @@ Go to the URL provided in the companion app.
 
 Copy the value under npsso key (the value blocked out in red) without the `"` values.
 
+
+# Start the HTTP Server.
+
+
+
+You should be brought to the "server" screen. Press s to start. This will start a HTTP Server that our switch can query to fetch data from.
+
+<img width="704" height="392" alt="Screenshot 2026-07-25 at 11 14 59" src="https://github.com/user-attachments/assets/b2143d69-0c2c-46ce-86e8-46d883c7d8f8" />
+
+Now, go over to akira.
+![settings](https://github.com/user-attachments/assets/f397d56e-7052-4b8f-940e-0b07c2b2f139)
+
+Enter the IP address for your pc which is running the companion app. As I have a few network interfaces on my examples, I know the one that I need is 192.168.20.123. yours may vary depending on your local setup (wifi, lan card, docker etc).
+
+Press the Fetch button. This will connect to the companion app and fetch from the http server we are running
+
+![settings](https://github.com/user-attachments/assets/0c2f4def-3fa8-4703-be27-2861df01c1eb)
+
+You should now see this:
+
+![token_censored](https://github.com/user-attachments/assets/3112cb80-4b75-4500-93e3-82560ca459a8)
+
+And now, go back to the main menu, and hit the Find Remote button. you should see this:
+
 # FAQ
 
 ## But why are you doing this? whats wrong with the lookup button?
