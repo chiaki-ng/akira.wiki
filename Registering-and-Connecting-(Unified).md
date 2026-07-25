@@ -22,6 +22,7 @@ Go to the URL provided in the companion app.
 
 <img width="500" height="150" alt="Screenshot 2026-07-25 at 10 49 20" src="https://github.com/user-attachments/assets/6af3342b-43b0-4b1d-b945-058427940cf3" />
 
+Copy the value under npsso key (the value blocked out in red) without the `"` values.
 
 # FAQ
 
