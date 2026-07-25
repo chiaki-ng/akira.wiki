@@ -1,0 +1,1 @@
+Please see https://github.com/xlanor/akira/wiki/Registering-and-Connecting-(Unified)
