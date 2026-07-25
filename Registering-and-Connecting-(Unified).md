@@ -68,6 +68,18 @@ Hit register, and then enter the 8 digit pin from Pair with remote play
 
 ![register](https://github.com/user-attachments/assets/a9fa0f8d-1c14-46d8-ad42-1a2d0370e6c8)
 
+# Adding a host (remote)
+
+Caveat: I wrote this for fun but I dont really use this feature. **UDP holepunching is tricky and it may or may not work**. 
+
+Since most people cant be bothered to read, I'm going to put this in red: 
+
+<span style="color: red;">Please read the below very, very carefully</span>
+The same [prereqs](https://streetpea.github.io/chiaki-ng/setup/remoteconnection/) apply.
+
+* Console must be updated to the latest firmware
+* ###  **Console must be registered locally prior to using remote connection via PSN**. This is required for the registration key
+* Remote Connection via PSN for PS4 only works with the main registered console for your PSN account (Note: this is a limitation imposed by Sony not a limitation specific to chiaki-ng)
 
 # FAQ
 
