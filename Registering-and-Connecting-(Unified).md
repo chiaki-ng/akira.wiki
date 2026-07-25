@@ -36,7 +36,7 @@ Press n to go to the next step.
 
 # Start the HTTP Server.
 
-
+<img width="647" height="596" alt="Screenshot 2026-07-25 at 11 19 57" src="https://github.com/user-attachments/assets/0334fc3a-261a-4318-9277-483288fea5be" />
 
 You should be brought to the "server" screen. Press s to start. This will start a HTTP Server that our switch can query to fetch data from.
 
