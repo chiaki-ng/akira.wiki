@@ -16,13 +16,13 @@ For this bit, you will need the **companion app** that comes with the release of
 
 To run the companion app in macOS/linux, download it, then `chmod +x` it, and then `./akira-companion-linux-amd64` (or whatever the companion app's name is).
 
-<img width="600" height="320" alt="step_1" src="https://github.com/user-attachments/assets/5c629d22-067b-43fb-83f5-a4b44d66ad5c" />
+![companion](https://github.com/user-attachments/assets/5c629d22-067b-43fb-83f5-a4b44d66ad5c)
 
 Run the companion app and generate a device id, then press n
 
 # 4. Fetching the npsso tokens
 
-![npsso](https://github.com/user-attachments/assets/808e5e2e-2af9-4815-b95b-0cc08833aac3)
+![npsso](https://github.com/user-attachments/assets/ce55003d-9f46-4486-856f-ad58f3b8a778)
 
 Go to the URL provided in the companion app **after you have logged in**.
 
