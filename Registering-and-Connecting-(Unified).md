@@ -1,6 +1,5 @@
-Since psn.flipscreen.games api is no longer working, and users kept asking and complaining that entering your account ID doesn't work
+**Since psn.flipscreen.games api is no longer working, and users kept asking and complaining that entering your account ID doesn't work, I have unified everything around the companion app instead.**
 
-The PSN login page on switch's browser is very flaky. Hence, I have unified both flows into a singular interface. You will **need** to use the companion app. 
 
 # Ensure that you're logged in to PSN
 
