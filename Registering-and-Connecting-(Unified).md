@@ -33,8 +33,7 @@ Copy the value under npsso key (the value blocked out in red) without the `"` va
 <img width="836" height="301" alt="Screenshot 2026-07-25 at 11 18 18" src="https://github.com/user-attachments/assets/6344a057-1997-4c81-be0c-7c29e667d0e7" />
 
 Paste it in and press enter. it should authenticate
-
-<img width="837" height="425" alt="Screenshot 2026-07-25 at 11 19 16" src="https://github.com/user-attachments/assets/bd979e02-fd12-4609-8c79-4dc795461fb2" />
+![auth](https://github.com/user-attachments/assets/2e50d522-b806-40dc-9c3f-10f06cf75547)
 
 Press n to go to the next step.
 
