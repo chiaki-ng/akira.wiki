@@ -4,9 +4,11 @@ This is mostly the same as [chiaki-ng](https://streetpea.github.io/chiaki-ng/set
 
 Then, come back to akira.
 
-Firstly, go to Settings -> PSN Account, and enter your PSN Account ID. If your profile is public, you can enter your Online ID and hit lookup it should populate it for you.
+**flipscreen's online lookup is broken. Do not use the lookup**
 
-Now, put your PS into pairing mode and have the 8 digit code ready.
+psntools.com
+
+You can get the base64 id from here.  After you get it, enter it into the account ID section of settings.
 
 Akira's discovery should run periodically and pick it up.
 
