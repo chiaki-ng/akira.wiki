@@ -135,7 +135,7 @@ Use whatever the fuck you want, and if you don't enjoy the improvements that hav
 
 **We do not take donations. This is a project done to fufill our own needs.**
 
-The following is a list of projects that I personally would donate to if I wanted to donate somewhere
+The following is a list of projects that I personally would donate to
 
 - [Streetpea](https://github.com/streetpea/chiaki-ng) for his work on chiaki-ng (Buy him a coffee)
 - [devkitPro](https://www.patreon.com/devkitPro) for their work on maintaining toolchains for homebrew platforms.
