@@ -100,7 +100,7 @@ Link it to a local console.
 
 ## But why are you doing this? whats wrong with the lookup button?
 
-There exists no native API for fetching an account ID. all APIs have a throwaway sony account using npsso under the hood to do the lookup.
+There exists no native unauthenticated API for fetching an account ID. all APIs have a throwaway sony account using npsso under the hood to do the lookup.
 
 The publicly avaliable ones went down and I have no interest in selfhosting my own API. The easiest mechanism is to streamline this, which is needed for remote play as well, and then fetch everything that is needed at one shot.
 
