@@ -18,12 +18,21 @@ Run the companion app and generate a device id, then press n
 
 # Fetching the npsso tokens
 
-Go to the URL provided in the companion app.
+<img width="845" height="359" alt="Screenshot 2026-07-25 at 11 17 36" src="https://github.com/user-attachments/assets/808e5e2e-2af9-4815-b95b-0cc08833aac3" />
+
+Go to the URL provided in the companion app **after you have logged in**.
 
 <img width="500" height="150" alt="Screenshot 2026-07-25 at 10 49 20" src="https://github.com/user-attachments/assets/6af3342b-43b0-4b1d-b945-058427940cf3" />
 
 Copy the value under npsso key (the value blocked out in red) without the `"` values.
 
+<img width="836" height="301" alt="Screenshot 2026-07-25 at 11 18 18" src="https://github.com/user-attachments/assets/6344a057-1997-4c81-be0c-7c29e667d0e7" />
+
+Paste it in and press enter. it should authenticate
+
+<img width="837" height="425" alt="Screenshot 2026-07-25 at 11 19 16" src="https://github.com/user-attachments/assets/bd979e02-fd12-4609-8c79-4dc795461fb2" />
+
+Press n to go to the next step.
 
 # Start the HTTP Server.
 
