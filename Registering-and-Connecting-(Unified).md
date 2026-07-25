@@ -130,3 +130,15 @@ I used to maintain chiaki-ng's switch port in-tree, and kkwong used to maintain 
 The reason why both ports stopped being updated was because it got very tiring to deal with users like this.
 
 Use whatever the fuck you want, and if you don't enjoy the improvements that have been made to the video rendering loop, input latency, wireguard, and external network connectivity, then.... just don't use it.
+
+## Do you take donations?
+
+**We do not take donations. This is a project done to fufill our own needs.**
+
+The following is a list of projects that I personally would donate to if I wanted to donate somewhere
+
+- [Streetpea](https://github.com/streetpea/chiaki-ng) for his work on chiaki-ng (Buy him a coffee)
+- [devkitPro](https://www.patreon.com/devkitPro) for their work on maintaining toolchains for homebrew platforms.
+- [Make-A-Wish](https://www.make-a-wish.org.uk/) to help make the world a better place
+- [Soup Kitchen London](https://soupkitchenlondon.org/) to help to feed the homeless.
+
