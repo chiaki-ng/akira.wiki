@@ -122,7 +122,7 @@ If you are unable to do Step 3, this means that the issue is connecting to your 
 - you have the right date/time set on your switch.
 - you are actually able to connect to the http server using curl from another device and pull the json at /tokens.
 
-## This app sucks! I hate <bla bla> and I think using <bla bla> is better! <insert angry reddit user noises>
+## This app sucks! I hate _bla bla_ and I think using _bla bla_ is better! _insert angry reddit user noises_
 
 Okay
 
