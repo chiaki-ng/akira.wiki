@@ -1,6 +1,6 @@
 Akira is a wrapper around [chiaki-ng](https://github.com/streetpea/chiaki-ng) to provide a GUI for using the chiaki-ng library to access the Playstation Remote Play protocol on the switch, enabling it to work as a Playstation client.
 
-It uses a fork with some switch specific changes which I hope to upstream eventually, mainly around the cryptography section for PSN handshakes/connections. This fork is located [here](https://github.com/xlanor/chiaki-ng).
+Please read the setup guide here: https://github.com/xlanor/akira/wiki/Registering-and-Connecting-(Unified)
 
 I previously did this in tree, however due to the amount of changes that I was making to this it was much better to take it out of tree than to break the .nro build for everyone. I should also point out that I don't own a ps4, so I don't know if it will work for it. Let me know!
 
@@ -16,9 +16,7 @@ As with Chiaki
 
 Here's an example of a bad network config that did not have VLAN filtering enabled, and was killing the access points by spiking them to 100% CPU usage by flooding them with bad packets. As you can imagine, the game was almost unplayable.
 
-<img width="814" height="676" alt="image" src="https://github.com/user-attachments/assets/d16aecfd-bf3c-4810-993b-b34317e7c2a8" />
-
-
+![fucked](https://github.com/user-attachments/assets/d16aecfd-bf3c-4810-993b-b34317e7c2a8)
 
 In my tests using a clean emummc, I found out that rouge sysmodules may cause core 3 to go to 100%, you can see this by using the tesla system status overlay homebrew
 
