@@ -6,7 +6,7 @@ Then, come back to akira.
 
 **flipscreen's online lookup is broken. Do not use the lookup**
 
-psntools.com
+[psntools.com](https://www.psntools.com/psn/checker)
 
 You can get the base64 id from here.  After you get it, enter it into the account ID section of settings.
 
