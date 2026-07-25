@@ -88,10 +88,12 @@ The same [prereqs](https://streetpea.github.io/chiaki-ng/setup/remoteconnection/
 After that, its very simple:
 
 Hit the Find Remote button
-<img width="1280" height="720" alt="2026072511330100-A0A2B0817EBF0D89637D53488325D969" src="https://github.com/user-attachments/assets/366ab74c-a646-439e-a308-4479dee0a76e" />
+
+![register](https://github.com/user-attachments/assets/366ab74c-a646-439e-a308-4479dee0a76e)
 
 Link it to a local console.
-<img width="1280" height="720" alt="2026072511330400-A0A2B0817EBF0D89637D53488325D969" src="https://github.com/user-attachments/assets/52c88649-b54e-4c88-9d46-e13daeeb7888" />
+
+![register](https://github.com/user-attachments/assets/52c88649-b54e-4c88-9d46-e13daeeb7888)
 
 
 # FAQ
@@ -124,5 +126,6 @@ If you are unable to do Step 3, this means that the issue is connecting to your 
 
 ## This app sucks! I hate _bla bla_ and I think using _bla bla_ is better! _insert angry reddit user noises_
 
-Okay
+I used to maintain chiaki-ng's switch port in-tree, and kkwong used to maintain his own fork of chiaki with rumble/hwdec.
 
+The reason why both ports stopped being updated was because it got very tiring to deal with users like this.
