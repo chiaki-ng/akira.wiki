@@ -129,3 +129,5 @@ If you are unable to do Step 3, this means that the issue is connecting to your 
 I used to maintain chiaki-ng's switch port in-tree, and kkwong used to maintain his own fork of chiaki with rumble/hwdec.
 
 The reason why both ports stopped being updated was because it got very tiring to deal with users like this.
+
+Use whatever the fuck you want, and if you don't enjoy the improvements that have been made to the video rendering loop, input latency, wireguard, and external network connectivity, then.... just don't use it.
