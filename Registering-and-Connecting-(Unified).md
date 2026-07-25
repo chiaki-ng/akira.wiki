@@ -49,13 +49,13 @@ Enter the IP address for your pc which is running the companion app. As I have a
 
 Press the Fetch button. This will connect to the companion app and fetch from the http server we are running
 
-![settings](https://github.com/user-attachments/assets/0c2f4def-3fa8-4703-be27-2861df01c1eb)
+<img width="1280" height="720" alt="2026072511311200-A0A2B0817EBF0D89637D53488325D969" src="https://github.com/user-attachments/assets/9d558983-edfa-4882-ac38-6514fc552540" />
 
 You should now see this:
 
-![token_censored](https://github.com/user-attachments/assets/3112cb80-4b75-4500-93e3-82560ca459a8)
+<img width="1280" height="720" alt="2026072511284600-A0A2B0817EBF0D89637D53488325D969" src="https://github.com/user-attachments/assets/b8f6d9d0-d519-4730-b15a-d5b9e07bc399" />
 
-And now, go back to the main menu, and hit the Find Remote button. you should see this:
+
 
 # FAQ
 
