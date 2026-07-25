@@ -1,8 +1,8 @@
-As of v0.4.0, akira displays these mappings in the button configuration menu.
+**As of v0.4.0, akira displays these mappings in the button configuration menu.**
 
 These mappings can also be remapped. 
 
-This page is left here for legacy reasons
+**This page is left here for legacy reasons**
 
 ##   Button Mappings (Switch → PS4/PS5)
 
