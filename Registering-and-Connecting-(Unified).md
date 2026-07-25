@@ -58,7 +58,11 @@ You should now see this:
 
 # Adding your first host (local)
 
+Autodiscovery **only works on the same subnet**. As my PS5 is in a different subnet entirely, I just use manual here:
 
+![manual](https://github.com/user-attachments/assets/a69b8e05-b85d-4463-ab52-fd57fef91899)
+
+![register](https://github.com/user-attachments/assets/ff03c0e3-5c72-400b-97ae-1ecd961c373f)
 
 
 # FAQ
