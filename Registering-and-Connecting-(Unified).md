@@ -8,7 +8,7 @@ Please ensure that you're already logged in to PSN before doing anything on your
 
 # Setup the companion app.
 
-<img width="1210" height="362" alt="Screenshot 2026-07-25 at 10 49 20" src="https://github.com/user-attachments/assets/6af3342b-43b0-4b1d-b945-058427940cf3" />
+<img width="500" height="202" alt="Screenshot 2026-07-25 at 10 49 20" src="https://github.com/user-attachments/assets/6af3342b-43b0-4b1d-b945-058427940cf3" />
 
 For this bit, you will need the **companion app** that comes with the release of akira. This app will run on a computer **on the same network as your switch**. **If you encounter an issue with connecting to the companion app, it is likely an issue with network connectivity between the switch and the computer. Please make sure your companion server is reachable via curl**
 
