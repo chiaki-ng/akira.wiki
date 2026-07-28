@@ -16,6 +16,10 @@ For this bit, you will need the **companion app** that comes with the release of
 
 To run the companion app in macOS/linux, download it, then `chmod +x` it, and then `./akira-companion-linux-amd64` (or whatever the companion app's name is).
 
+If you're on macOS, please note that macOS blocks unknown publishers by default and you'll need to enable it in your System Settings.
+![macOS](https://github.com/user-attachments/assets/7a9df9ff-580d-45f2-b72c-e51ab3e58863)
+
+
 ![companion](https://github.com/user-attachments/assets/5c629d22-067b-43fb-83f5-a4b44d66ad5c)
 
 Run the companion app and generate a device id, then press n
